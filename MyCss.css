@@ -1,0 +1,33 @@
+body {
+  background-image: url("MAMA\ MARY.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+nav{ 
+ background: #130008; 
+ padding: 10px;
+ text-align: center;
+}
+
+  
+nav a{
+text-decoration-color: rgb(244, 245, 245);
+margin: 10px;
+text-decoration: none;
+font-weight: bold;
+}
+
+div.pangit{
+  font-family: papyrus;
+  color:rgb(255, 255, 255);
+  border-style: double;
+}
+ 
+div.bakla{
+  font-family: cursive MT;
+}
+
+
+
